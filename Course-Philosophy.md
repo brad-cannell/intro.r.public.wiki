@@ -1,0 +1,1 @@
+Use the lab time to connect, understand, and mentor. Not to deliver content.
