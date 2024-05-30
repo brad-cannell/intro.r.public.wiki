@@ -1,0 +1,3 @@
+Here are some examples of questions that are worded in a way that make them difficult to answer. I may want to use them as examples in the future.
+
+> Dear Dr. Connell, I hope you are doing well. I have a question, how do we get a quarto file with line numbers showing on the left side? As I was unable to get it. I also found inconsistency in running the codes in quarto script using run button. I started with creating quarto file using the top left side drop down by clicking on quarto document, then I added the tile and picked formatting as html. When I got the file in r panel I also added embed-resource: true but it did not allow me to run the codes and was giving me error. Kindly help me what am I doing wrong?
